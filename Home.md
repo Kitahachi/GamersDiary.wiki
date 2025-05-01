@@ -1,7 +1,7 @@
-
+# Domain Model Concept
 ![domainmodel](https://github.com/user-attachments/assets/ff3196cc-41fb-4406-88dc-9291f2a03bb0)
 
-
+# Domain Model Classes
 ### Gamer
 A registered user of A Gamer’s Diary who writes, reads, and manages diary entries about games.
 
